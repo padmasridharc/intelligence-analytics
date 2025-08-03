@@ -1,0 +1,45 @@
+title: "[TITLE]"
+labels: ["decision record", "agreement", "new"]
+
+body:
+- type: textarea
+  id: context-scope
+  attributes:
+    label: Context / Scope
+    description: "Context information and scope that influences the decision like feature name and description"
+  validations:
+    required: true
+- type: textarea
+  id: members
+  attributes:
+    label: Decision Body Members
+    description: "Who is in the decision body?  What is their role?"
+  validations:
+    required: true
+- type: textarea
+  id: proposal
+  attributes:
+    label: Decision
+    description: "Be specific about the decision. What should be done? How should it be done? Who should do it?"
+  validations:
+    required: true
+- type: textarea
+  id: trade-offs
+  attributes:
+    label: Trade-offs / Compromises
+    description: "What are the situational decisions being made that involves diminishing or losing on something?"
+- type: textarea
+  id: risks
+  attributes:
+    label: Risks
+    description: "Is there any uncertainty about the effects / implications of the tradeoffs that can be foreseen?"
+- type: textarea
+  id: additional-agreements
+  attributes:
+    label: Opportunities
+    description: "What are some opportunities that should be considered as part of this decision?"
+- type: textarea
+  id: resources
+  attributes:
+    label: Resources
+    description: "What resources were used as part of making the decision?  Include links to any relevant documentation."

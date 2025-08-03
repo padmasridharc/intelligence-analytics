@@ -1,0 +1,12 @@
+site_name: "intelligence-analytics-capability"
+site_description: "Store all technical details of dashboard and Backend system Architecture"
+repo_url: https://github.com/padmasridharc/intelligence & analytics
+edit_uri: edit/main/docs
+
+nav:
+  - Introduction: index.md
+  - Contributors: contributors.md
+  - Contributing: contributing.md
+
+plugins:
+  - techdocs-core
