@@ -19,7 +19,7 @@ jobs:
       TECHDOCS_S3_BUCKET_NAME: 'bayer-backstage-docs-prod'
       ENTITY_NAMESPACE: 'default'
       ENTITY_KIND: 'Component'
-      ENTITY_NAME:  "intelligence-analytics-capability"
+      ENTITY_NAME:  "intelligence-analytics-capability-Strategy"
 
     steps:
       - name: Checkout code

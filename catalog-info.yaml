@@ -1,12 +1,12 @@
 apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
-  name: "intelligence-analytics-capability"
-  description: "Store all technical details of dashboard and Backend system Architecture"
+  name: intelligence-analytics-capability
+  description: Store all technical details of dashboard and Backend system Architecture
   annotations:
     github.com/project-slug: padmasridharc/intelligence & analytics
     backstage.io/techdocs-ref: dir:.
 spec:
   type: documentation
   lifecycle: experimental
-  owner: "group:default/intelligence & analytics"
+  owner: group:default/intelligence & analytics

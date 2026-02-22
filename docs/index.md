@@ -1,6 +1,6 @@
-## intelligence-analytics-capability
+## intelligence-analytics-capability-Strategy
 
-Store all technical details of dashboard and Backend system Architecture
+intelligence-analytics-capability-Strategy
 
 ## Getting started
 
